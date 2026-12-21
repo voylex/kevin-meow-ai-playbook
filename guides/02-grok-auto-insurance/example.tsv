@@ -1,0 +1,4 @@
+﻿Name名称	Term期限	Start生效日	Payment付款	Liability责任险	Collision碰撞自付额	Comprehensive综合自付额	UM_UIM保障	Medical医疗	Other附加保障	Exclusions除外条件	Discounts折扣条件	Total含费总价	Fees已含费用	Verified已核实
+Renewal	6 months	2027-03-01	Paid in full	100/300/100 ($k)	500	250	100/300 ($k) BI	MedPay 5000	Rental 30/day 900 max	None in sample	No tracking or bundle	2800	0	YES
+A	6 months	2027-03-01	Paid in full	100/300/100 ($k)	1000	250	100/300 ($k) BI	MedPay 5000	Rental 30/day 900 max	None in sample	No tracking or bundle	2200	0	YES
+A-revised	6 months	2027-03-01	Paid in full	100/300/100 ($k)	500	250	100/300 ($k) BI	MedPay 5000	Rental 30/day 900 max	None in sample	No tracking or bundle	2480	0	YES

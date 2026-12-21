@@ -4,6 +4,14 @@
 
 硅谷打工喵 Kevin 把上班遇到的麻烦唱成歌。这里收录每首歌背后的 AI 小实验，附上能直接拿来试的指令、数据和检查方法。
 
+## 第 02 集 · 我又没撞车
+
+### [用 Grok 问车险，怎么比才知道省了多少？](guides/02-grok-auto-insurance/README.md)
+
+Kevin 拿到了便宜 600 美元的报价。先别开罐头，看看碰撞险自付额有没有变。用中英文话术排练询价，再拿两份书面报价核对保障。金额为剧情示例，尚未实测电话询价。
+
+[空白比价表](guides/02-grok-auto-insurance/quotes.tsv?raw=1) · [示例数据](guides/02-grok-auto-insurance/example.tsv) · [本地检查脚本](guides/02-grok-auto-insurance/check_quotes.py) · [English](guides/02-grok-auto-insurance/README.en.md)
+
 ## 第 01 集 · 一爪没动
 
 <a href="guides/01-skydive/README.md"><img align="right" width="132" src="kevin-meow.png" alt="《一爪没动》封面，Kevin 双爪捧着冰咖啡"></a>

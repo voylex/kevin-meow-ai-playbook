@@ -4,6 +4,14 @@
 
 Kevin is a cat with a day job in Silicon Valley. He turns office headaches into songs. Here you can try the AI experiments behind the music, with sample data, prompts, and ways to check the results.
 
+## Episode 02 · I Didn’t Even Crash!
+
+### [Ask Grok about US auto insurance and compare written quotes](guides/02-grok-auto-insurance/README.en.md)
+
+Kevin found a quote for $600 less. Did the collision deductible change? Rehearse the call, then check the terms side by side. The prices are fictional. We haven’t tested a live insurance call.
+
+[Blank worksheet](guides/02-grok-auto-insurance/quotes.tsv?raw=1) · [Example](guides/02-grok-auto-insurance/example.tsv) · [Offline checker](guides/02-grok-auto-insurance/check_quotes.py) · [中文](guides/02-grok-auto-insurance/README.md)
+
 ## Episode 01 · Didn’t Lift a Paw
 
 <a href="guides/01-skydive/README.en.md"><img align="right" width="132" src="kevin-meow.png" alt="Kevin holding an iced coffee with both paws on the cover of Didn’t Lift a Paw"></a>
