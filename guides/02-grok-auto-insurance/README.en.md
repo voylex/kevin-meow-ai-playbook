@@ -1,31 +1,43 @@
-# How to use Grok to ask about US auto insurance quotes
+# Grok Bot: Ask AI to make a phone call for you
 
-[中文](README.md) · **English** · Kevin Meow’s AI Playbook · Episode 02 · December 21, 2026
+[中文](README.md) · **English**
 
-Kevin’s renewal costs **$2,800 for six months**. A new quote comes in at **$2,200**. Before you spend the difference on cat food, ask one question. *Is the collision deductible still $500?*
+**Kevin Meow’s AI Playbook · Episode 02 · I Didn’t Even Crash!** | First example: calling a US auto insurer
 
-The video and prices are fictional. We checked the offline comparison script with sample data. We haven’t placed an insurance call with Grok or obtained a real quote. Requirements vary by insurer and state.
+“Please hold.” “Try again tomorrow.” Halfway through another round of hold music, Kevin remembers he could ask Grok to make the call.
 
-## Try the $600 example
+[Grok Bot can place outbound calls](https://www.youtube.com/watch?v=V2OVD7K6KBo&t=223s). **Give it instructions in Chinese and ask it to speak English with the person who picks up.** You could ask a garage about walk-ins, a restaurant about seating six on Saturday, or an insurer about getting a quote.
 
-| Six-month term, same driver and car | Renewal | Quote A | A revised |
-|---|---:|---:|---:|
-| Total including mandatory fees | $2,800 | $2,200 | $2,480 |
-| Collision deductible | $500 | **$1,000** | $500 |
-| Comprehensive deductible | $250 | $250 | $250 |
+In a voice chat, you talk to Grok. On an outbound call, Grok talks to the business. You decide what it should ask next and when it should stop so you can take over.
 
-Quote A changes what you pay on a covered collision claim. Ask for a revised quote with the original deductible. Don’t subtract the deductible increase from the premium difference. In this example, once the insurer matches the terms, the revised quote comes in **$320 lower**. See the [NAIC shopping guide](https://content.naic.org/sites/default/files/consumer-auto-shopping-tool.pdf).
+## Try two questions for a local garage
 
-## 1. Gather the terms privately
+Check your Grok Bot account for outbound calling, supported destinations, number restrictions, limits and fees. [Plans](https://grok.com/pricing) · [Calling demo at 3:43](https://www.youtube.com/watch?v=V2OVD7K6KBo&t=223s) · [Call controls at 6:10](https://www.youtube.com/watch?v=V2OVD7K6KBo&t=370s)
 
-Use your renewal notice and declarations page. Keep the originals on your device. Copy the following into the [blank TSV](quotes.tsv?raw=1) in Excel or Numbers.
+Paste this into chat to preview the call. Swap in a different business, number and questions for another errand.
 
-- Enter the renewal in the first data row. Match the start date, policy term and payment method. Enter the full dollar total including all mandatory charges. The fees column records charges already included in the total. Use plain numbers without currency signs or separators.
-- Match bodily injury and property damage limits as written, both physical damage deductibles, uninsured and underinsured motorist coverage, and applicable MedPay or PIP. Write “None” for confirmed absent coverage. Leave unknown values blank.
-- Check rental reimbursement limits, roadside assistance, endorsements, exclusions, and discount requirements. Confirm the same drivers, vehicles, garaging location, use and accurate annual mileage privately. Don’t put names or identifiers in the worksheet.
-- Mark Verified as YES only after checking those assumptions and written terms. Use consistent wording. The [California comparison tool](https://interactive.web.insurance.ca.gov/apex/f?p=111:10) illustrates sample profiles. Obtain a quote for your own situation separately.
+```text
+Do not dial yet. Show me the plan and opening line. Wait for my explicit approval.
+Call [garage] at [verified number that accepts AI calls] in English.
+Introduce yourself as an AI assistant calling for a customer. Ask if they are
+willing to continue. Stop if they decline.
+Can I walk in for an oil change this Saturday? If appointments are required,
+what is the earliest available time?
+Do not book anything or share personal details. Make one attempt only.
+Summarize confirmed answers, unanswered questions and my next step.
+```
 
-## 2. Rehearse in chat first
+**Before dialing**, verify the number, scope, permission for AI calls, any required prior consent and recording arrangements. A public listing alone does not establish consent. If unsure or calling is unavailable, rehearse in chat and call yourself. [FCC ruling on artificial voices](https://docs.fcc.gov/public/attachments/FCC-24-17A1_Rcd.pdf)
+
+**After the call**, check the answer against your question. “We open at nine” still leaves walk-in availability unconfirmed.
+
+## This episode · Grok makes the call while Kevin sips tea
+
+Kevin’s six-month renewal costs **$2,800**. He wants Grok to ask about matching his coverage and available discounts. Kevin handles identity checks and documents himself.
+
+> The story and prices are fictional. We haven’t called an insurer with Grok or obtained a real quote.
+
+### 1. Rehearse in chat first
 
 ```text
 Do not call or submit anything. Role-play an auto insurance agent in [state].
@@ -35,9 +47,7 @@ without announcing it and see if I catch it. End with three follow-up questions.
 Do not request identifying information.
 ```
 
-See the [Grok Bot calling demo at 3:43](https://www.youtube.com/watch?v=V2OVD7K6KBo&t=223s). At review, the [pricing page](https://grok.com/pricing) listed Grok Bot under Premium at $30/month. Check actual calling access, limits, number restrictions and costs in your account. If unavailable, go straight to step 4.
-
-## 3. Optional AI call for general questions
+### 2. Optional AI call for general questions
 
 Verify the business line on the insurer’s website. Only proceed if the insurer accepts AI calls and any required prior consent is in place. A public number alone doesn’t establish permission. If uncertain about permission, recording or the type of line, call personally without recording. See the [FCC ruling on artificial voices](https://docs.fcc.gov/public/attachments/FCC-24-17A1_Rcd.pdf).
 
@@ -56,7 +66,7 @@ purchases, changes, cancellations, callbacks or redials. Separate confirmed fact
 unknowns and next steps. Never invent a quote or treat an estimate as a firm offer.
 ```
 
-## 4. Request the written quote yourself
+### 3. Request the written quote yourself
 
 Use a verified official channel for personal details. Substitute your actual policy terms in these examples.
 
@@ -68,13 +78,4 @@ Use a verified official channel for personal details. Substitute your actual pol
 
 Ask what mileage evidence is needed, whether a tracking app is required, whether driving data can raise the price and when each discount expires. Request separate auto-only and bundled prices. Compare combined auto and renters costs over the same period. A quote alone does not establish active coverage.
 
-## 5. Check the figures
-
-Download [sample data](example.tsv?raw=1) and the [Python 3 checker](check_quotes.py?raw=1). Save them alongside your completed quotes.tsv file. The checker runs locally with no dependencies.
-
-```bash
-python3 check_quotes.py example.tsv
-python3 check_quotes.py quotes.tsv
-```
-
-A should flag the collision deductible. A-revised should show $320 lower. If the checker flags a mismatch, ask for clarification before comparing. It only compares the text entered. It cannot detect omitted exclusions, verify eligibility or make coverage decisions. If the phone menu loops, use the insurer’s official quote page. If all you have is a monthly estimate, leave the row unverified.
+**Got a written quote?** [Check the $600 difference with the worksheet and offline checker →](compare.en.md)

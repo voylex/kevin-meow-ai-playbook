@@ -6,11 +6,11 @@ Kevin is a cat with a day job in Silicon Valley. He turns office headaches into 
 
 ## Episode 02 · I Didn’t Even Crash!
 
-### [Ask Grok about US auto insurance and compare written quotes](guides/02-grok-auto-insurance/README.en.md)
+### [Grok Bot: Ask AI to make a phone call for you](guides/02-grok-auto-insurance/README.en.md)
 
-Kevin found a quote for $600 less. Did the collision deductible change? Rehearse the call, then check the terms side by side. The prices are fictional. We haven’t tested a live insurance call.
+Try a reusable call prompt for a garage, then follow Kevin as he prepares an English-language call to an auto insurer. The insurance example is fictional.
 
-[Blank worksheet](guides/02-grok-auto-insurance/quotes.tsv?raw=1) · [Example](guides/02-grok-auto-insurance/example.tsv) · [Offline checker](guides/02-grok-auto-insurance/check_quotes.py) · [中文](guides/02-grok-auto-insurance/README.md)
+[Quote comparison worksheet and checker](guides/02-grok-auto-insurance/compare.en.md) · [中文](guides/02-grok-auto-insurance/README.md)
 
 ## Episode 01 · Didn’t Lift a Paw
 

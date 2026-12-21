@@ -6,11 +6,11 @@
 
 ## 第 02 集 · 我又没撞车
 
-### [用 Grok 问车险，怎么比才知道省了多少？](guides/02-grok-auto-insurance/README.md)
+### [Grok Bot：让 AI 帮你打电话](guides/02-grok-auto-insurance/README.md)
 
-Kevin 拿到了便宜 600 美元的报价。先别开罐头，看看碰撞险自付额有没有变。用中英文话术排练询价，再拿两份书面报价核对保障。金额为剧情示例，尚未实测电话询价。
+你用中文交代，Grok 用英语打电话。先用一段通用指令问修车店周六能不能直接去，再看 Kevin 怎么把它改成车险询价电话。车险情节为模拟示例。
 
-[空白比价表](guides/02-grok-auto-insurance/quotes.tsv?raw=1) · [示例数据](guides/02-grok-auto-insurance/example.tsv) · [本地检查脚本](guides/02-grok-auto-insurance/check_quotes.py) · [English](guides/02-grok-auto-insurance/README.en.md)
+[附录 · 车险比价表和检查脚本](guides/02-grok-auto-insurance/compare.md) · [English](guides/02-grok-auto-insurance/README.en.md)
 
 ## 第 01 集 · 一爪没动
 
