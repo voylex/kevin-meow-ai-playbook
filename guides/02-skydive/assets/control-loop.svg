@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="410" viewBox="0 0 1080 410" role="img" aria-label="输入、定位、执行，再由人检查结果" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<title>输入、定位、执行，再由人检查结果</title>
+<rect x="0" y="0" width="1080" height="410" fill="#0b1629" rx="18" />
+
+<path d="M38 35.5v11" fill="none" stroke="#55e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M45 29v24" fill="none" stroke="#55e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 32.5v17" fill="none" stroke="#55e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M59 26v30" fill="none" stroke="#55e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M66 35v12" fill="none" stroke="#55e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+<text x="86" y="48" font-size="20" fill="#f4f7ff" font-weight="600" text-anchor="start" font-family="ui-monospace, Menlo, Consolas, monospace">KEVIN MEOW  /  EP.01</text>
+
+<text x="1044" y="48" font-size="20" fill="#55e3cf" font-weight="600" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">02  /  COMPUTER USE</text>
+
+<path d="M36 76 H1044" fill="none" stroke="#2a405a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+<path d="M165 152v8" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M173 140v32" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M181 132v48" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M189 124v64" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M197 136v40" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M205 128v56" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M213 140v32" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M221 132v48" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M229 148v16" fill="none" stroke="#55e3cf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="200" y="250" font-size="33" fill="#f4f7ff" font-weight="600" text-anchor="middle">输入指令</text>
+<text x="200" y="300" font-size="25" fill="#a6bbd3" font-weight="450" text-anchor="middle">语音或文字</text>
+<path d="M502 141 v-19 h19 M559 122 h19 v19 M578 171 v19 h-19 M521 190 h-19 v-19" fill="none" stroke="#55e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="517" y="161" width="11" height="13" fill="#468fff" rx="1" />
+<rect x="535" y="148" width="11" height="26" fill="#468fff" rx="1" />
+<rect x="553" y="135" width="11" height="39" fill="#468fff" rx="1" />
+<text x="540" y="250" font-size="33" fill="#f4f7ff" font-weight="600" text-anchor="middle">定位目标</text>
+<text x="540" y="300" font-size="25" fill="#a6bbd3" font-weight="450" text-anchor="middle">找到整个系列</text>
+<path d="M856 123 L870 186 L885 168 L907 191 L918 180 L894 157 L918 149 Z" fill="none" stroke="#55e3cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M840 130 l-12 -3 M852 109 l-5 -9 M871 116 l10 -10 M842 148 l-12 8" fill="none" stroke="#ff9648" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="880" y="250" font-size="33" fill="#f4f7ff" font-weight="600" text-anchor="middle">执行动作</text>
+<text x="880" y="300" font-size="25" fill="#a6bbd3" font-weight="450" text-anchor="middle">只改填充色</text>
+<path d="M352 167 h36 m-10 -10 l10 10 -10 10" fill="none" stroke="#55e3cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M692 167 h36 m-10 -10 l10 10 -10 10" fill="none" stroke="#55e3cf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M880 332 v24 q0 10 -10 10 H210 q-10 0 -10 -10 v-24 m-9 10 l9 -10 9 10" fill="none" stroke="#55e3cf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="356" y="342" width="368" height="48" fill="#0b1629" rx="0" />
+<text x="540" y="375" font-size="27" fill="#55e3cf" font-weight="600" text-anchor="middle">检查结果，再发下一句</text>
+</svg>
