@@ -4,6 +4,14 @@
 
 Kevin is a cat with a day job in Silicon Valley. He turns office headaches into songs. Here you can try the AI experiments behind the music, with sample data, prompts, and ways to check the results.
 
+## Episode 03 · Three Years of Dust
+
+### [Muse | Take a photo and let AI sell your stuff](guides/03-muse-ebay/README.en.md)
+
+I sent Muse a photo of my LEGO set and asked what it was worth. Muse suggested more angles, listed the set on eBay and negotiated with buyers until it sold. I stayed in one chat.
+
+[Three sample replies for buyers](guides/03-muse-ebay/replies.md) · [中文](guides/03-muse-ebay/README.md)
+
 ## Episode 02 · I Didn’t Even Crash!
 
 ### [Grok Bot: Ask AI to make a phone call for you](guides/02-grok-auto-insurance/README.en.md)

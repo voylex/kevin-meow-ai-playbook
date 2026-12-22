@@ -4,6 +4,14 @@
 
 硅谷打工喵 Kevin 把上班遇到的麻烦唱成歌。这里收录每首歌背后的 AI 小实验，附上能直接拿来试的指令、数据和检查方法。
 
+## 第 03 集 · 吃灰三年
+
+### [Muse｜拍张照，让 AI 帮你卖闲置](guides/03-muse-ebay/README.md)
+
+吃灰的乐高还能卖多少钱？我在 Muse 对话框里问价，按它的建议补拍照片。接下来，Muse 帮我在 eBay 上架、回复买家、谈价，直到成交。
+
+[买家常见问题与英文回复](guides/03-muse-ebay/replies.md) · [English](guides/03-muse-ebay/README.en.md)
+
 ## 第 02 集 · 我又没撞车
 
 ### [Grok Bot：让 AI 帮你打电话](guides/02-grok-auto-insurance/README.md)
