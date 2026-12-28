@@ -4,6 +4,14 @@
 
 Kevin is a cat with a day job in Silicon Valley. He turns office headaches into songs. Here you can try the AI experiments behind the music, with sample data, prompts, and ways to check the results.
 
+## Episode 04 · I Write Code
+
+### [ChatGPT Live | How to show AI a crooked cabinet door](guides/04-chatgpt-live-cabinet/README.en.md)
+
+Kevin asked about the screws. The camera saw his paw pads. Try live video with a mug and a book, then see how to frame a cabinet door and ask which screw “the next one” means. The repair is an animated example.
+
+[Two-page visual guide in Chinese (PDF)](guides/04-chatgpt-live-cabinet/mobile-guide.pdf) · [中文](guides/04-chatgpt-live-cabinet/README.md)
+
 ## Episode 03 · Three Years of Dust
 
 ### [Muse | Take a photo and let AI sell your stuff](guides/03-muse-ebay/README.en.md)

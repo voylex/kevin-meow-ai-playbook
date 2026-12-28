@@ -4,6 +4,14 @@
 
 硅谷打工喵 Kevin 把上班遇到的麻烦唱成歌。这里收录每首歌背后的 AI 小实验，附上能直接拿来试的指令、数据和检查方法。
 
+## 第 04 集 · 我是写代码的
+
+### [ChatGPT Live｜柜门歪了，怎么拍给 AI 看？](guides/04-chatgpt-live-cabinet/README.md)
+
+Kevin 想数合页上的螺丝，镜头里却全是肉垫。先拿杯子和书试试实时视频，再用三个角度拍清柜门，问清「旁边那颗」到底是哪颗。修门情节为动画演绎。
+
+[两页手机图解（PDF）](guides/04-chatgpt-live-cabinet/mobile-guide.pdf) · [English](guides/04-chatgpt-live-cabinet/README.en.md)
+
 ## 第 03 集 · 吃灰三年
 
 ### [Muse｜拍张照，让 AI 帮你卖闲置](guides/03-muse-ebay/README.md)
